@@ -2,8 +2,8 @@
   "plurals": {
     "-s": "",
     "-s_other": "s",
-    "no": "",
-    "no_other": "<Duration /> ",
+    "count": "",
+    "count_other": "{{count}} ",
     "since": "",
     "since_other": " from now"
   },
@@ -11,10 +11,10 @@
     "it": "it",
     "it_other": "them"
   },
-  "ordinal_1": "next",
-  "ordinal_2": "<Count />nd",
-  "ordinal_3": "<Count />rd",
-  "ordinal": "<Count />th",
+  "ordinalNext_1": "next",
+  "ordinalNext_2": "2nd",
+  "ordinalNext_3": "2rd",
+  "ordinalNext": "{{context}}th",
 
   "AyaAccelerationSe": {
     "Name": "Acceleration",
@@ -1118,7 +1118,7 @@
   },
   "SanaeSpiritManaSe": {
     "Name": "Summoner Practice",
-    "Description": "At the start of <PlayerName />'s $t(ordinal, { 'context': {{Count}} }) turn$t(plurals.since, { 'count': {{Count}} }), gain <Level /> <h>Spirit</h> and add a <h>Radiance</h> to the hand."
+    "Description": "At the start of <PlayerName />'s $t(ordinalNext, { 'context': {{Count}} }) turn$t(plurals.since, { 'count': {{Count}} }), gain <Level /> <h>Spirit</h> and add a <h>Radiance</h> to the hand."
   },
   "SanaeStatusTalismanSe": {
     "Name": "Paper Handicrafts",
@@ -1130,7 +1130,7 @@
   },
   "TurnStartDontLoseMana": {
     "Name": "Retain Mana",
-    "Description": "<OwnerName /> does not lose Mana at the start of the next $t(plurals.no, { 'count': {{Duration}} })turn$t(plurals.-s, { 'count': {{Duration}} })."
+    "Description": "<OwnerName /> does not lose Mana at the start of the next $t(plurals.count, { 'count': {{Duration}} })turn$t(plurals.-s, { 'count': {{Duration}} })."
   },
 
   "CautionStatus": {

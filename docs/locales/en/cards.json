@@ -17,11 +17,11 @@
     "it": "it",
     "it_other": "them"
   },
-  "ordinal_1": "<Value2 />st",
-  "ordinal_2": "<Value2 />nd",
-  "ordinal_3": "<Value2 />rd",
-  "ordinal": "<Value2 />th",
 
+  "ordinal_1": "1st",
+  "ordinal_2": "2nd",
+  "ordinal_3": "3rd",
+  "ordinal": "{{context}}th",
   "AyaAdventoftheDivineGrandson": {
     "Name": "Advent of the Divine Grandson",
     "Description": "Gain <Mana />.<br />Draw cards until the hand is full.<br /><PlayerName /> is immune to all debuffs.<br />All cards are played twice.<br /><h>Limited【<ToolPlayableTimes />】</h>",
