@@ -15,7 +15,7 @@
   "ordinalNext_2": "2nd",
   "ordinalNext_3": "2rd",
   "ordinalNext": "{{context}}th",
-
+  "=== AyaPlayerUnit ===": "Mod",
   "AyaAccelerationSe": {
     "Name": "Acceleration",
     "Description": "<OwnerName />'s <h>Graze</h> is replenished to <Count /> at the end of her turn.<br />Whenever <OwnerName /> <h>Grazes</h> an attack, they lose 2 <h>Acceleration</h>."
@@ -508,7 +508,7 @@
     "Name": "Watch the World Burn",
     "Description": "At the end of <PlayerName />'s turn, apply <Level /> <h>Hellfire</h> to each enemy."
   },
-
+  "=== lvalonexrumia ===": "Mod",
   "seaccel": {
     "Name": "Accelerate",
     "Description": "At the start of <OwnerName />'s next turn, gain <Level /> <h>Graze</h>."
@@ -681,7 +681,7 @@
     "Name": "The World Burns",
     "Description": "Whevener <PlayerName /> applies <h>Blood Mark</h> or <h>Bleed</h> to an enemy, also apply <Level /> of the other.\""
   },
-
+  "=== Momiji ===": "Mod",
   "BlackWindSe": {
     "Name": "Black Wind",
     "Description": "<h>Air Cutters</h> inflict 1 Vulnerable."
@@ -794,7 +794,7 @@
     "Name": "Woodland Sentry",
     "Description": "At the end of <OwnerName />'s turn, gain <h>Block</h> equal to <Level /> times the number of cards in hand."
   },
-
+  "=== PatchouliMod ===": "Mod",
   "PatchouliAstronomyStudySe": {
     "Name": "Astronomy Study",
     "Description": "At the start of the Player's turn, if there are no <h>Astronomies</h> in the hand, add <Level /> <h>Astronomy</h> to the hand."
@@ -914,7 +914,7 @@
     "Name": "Wood Sign",
     "Description": "<h>Passive</h>: Increase this <h>Sign's Active</h> damage by <PassiveAmount />.<br /><h>Active</h>: Deal <ActiveAmount /> to the enemy with the most life. Gain <ManaG />."
   },
-
+  "=== ReimuUnifierMod ===": "Mod",
   "FakeCuriositySe": {
     "Name": "I'm Really Curious!",
     "Description": "This is a workaround to add keywords description to cards.    "
@@ -1059,7 +1059,7 @@
     "Name": "Team Up [Condition]",
     "Description": "This is a workaround to add keywords description to cards.    "
   },
-
+  "=== Sanae_Kochiya ===": "Mod",
   "AmuletForEnemy": {
     "Name": "Bulwark",
     "Description": "Negate the next <Level /> non-Status cards that would be added (<h>Exile</h> them instead)."
@@ -1132,7 +1132,7 @@
     "Name": "Retain Mana",
     "Description": "<OwnerName /> does not lose Mana at the start of the next $t(plurals.count, { 'count': {{Duration}} })turn$t(plurals.-s, { 'count': {{Duration}} })."
   },
-
+  "=== Utsuho ===": "Mod",
   "CautionStatus": {
     "Name": "CAUTION!",
     "Description": "At the start of <PlayerName />'s turn, enter <h>Burst</h> and gain <h>Time Limit</h> <Mana1 />."
@@ -1201,6 +1201,7 @@
     "Name": "Waste Not",
     "Description": "When you exile a card, gain <Level /> <h>Heat</h>"
   },
+  "=== YoumuMod ===": "Mod",
   "YoumuAgelessObsessionSe": {
     "Name": "Ageless Obsession",
     "Description": "Whenever an enemy gains <h>Lock On</h>, apply <h>Lock On</h> <Level /> additional times."

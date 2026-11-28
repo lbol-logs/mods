@@ -1,4 +1,5 @@
 {
+  "=== AyaPlayerUnit ===": "Mod",
   "AyaBossFlandre": "Flandre Scarlet",
   "AyaBossKoishi": "Koishi Komeiji",
   "AyaBossOkina": "Okina Matara",
@@ -25,18 +26,24 @@
   "AyaTargetDummy": "Target Dummy",
   "FlandrePlayerUnit": "Flandre Scarlet",
   "FlandrePlayerUnit_short": "Flandre",
-
+  "=== lvalonexrumia ===": "Mod",
   "lvalonexrumia": "EX Rumia",
+  "=== Momiji ===": "Mod",
   "Momiji": "Momiji Inubashiri",
   "Momiji_short": "Momiji",
+  "=== PatchouliMod ===": "Mod",
   "PatchouliMod": "Patchouli Knowledge",
   "PatchouliMod_short": "Patchouli",
+  "=== ReimuUnifierMod ===": "Mod",
   "ReimuUnifierMod": "Reimu Hakurei, Unifier",
   "ReimuUnifierMod_short": "ReimuAlter",
+  "=== Sanae_Kochiya ===": "Mod",
   "Sanae_Kochiya": "Sanae Kochiya",
   "Sanae_Kochiya_short": "Sanae",
+  "=== Utsuho ===": "Mod",
   "Utsuho": "Utsuho Reiuji",
   "Utsuho_short": "Utsuho",
+  "=== YoumuMod ===": "Mod",
   "YoumuMod": "Youmu Konpaku",
   "YoumuMod_short": "Youmu"
 }
