@@ -1,9 +1,9 @@
 {
   "plurals": {
-    "no": "",
-    "no_other": " <Duration /> ",
+    "count": "",
+    "count_other": " {{count}} ",
     "turn": "下",
-    "turn_other": "<Count /> 回合后的"
+    "turn_other": "{{count}} 回合后的"
   },
   "=== AyaPlayerUnit ===": "Mod",
   "AyaAccelerationSe": {
@@ -895,7 +895,7 @@
   },
   "TurnStartDontLoseMana": {
     "Name": "保留法力",
-    "Description": "<OwnerName />的下$t(plurals.no, { 'count': {{Duration}} })个回合开始时，不会失去法力。"
+    "Description": "<OwnerName />的下$t(plurals.count, { 'count': {{Duration}} })个回合开始时，不会失去法力。"
   },
   "=== YoumuMod ===": "Mod",
   "YoumuAgelessObsessionSe": {

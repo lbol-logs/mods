@@ -1,15 +1,15 @@
 {
   "plurals": {
     "no": "",
-    "no_other": "<Duration />",
+    "no_other": "{{count}}",
     "turn": "次の",
-    "turn_other": "<Count />ターン後",
+    "turn_other": "{{count}}ターン後",
     "until": "まで",
     "until_other": "",
     "rounds": "このラウンド終了まで",
-    "rounds_other": "次の<Duration />ラウンドの間",
+    "rounds_other": "次の{{count}}ラウンドの間",
     "turns": "ターン終了時まで",
-    "turns_other": "次の<Duration />ターンの間"
+    "turns_other": "次の{{count}}ターンの間"
   },
   "=== AyaPlayerUnit ===": "Mod",
   "AyaAccelerationSe": {
