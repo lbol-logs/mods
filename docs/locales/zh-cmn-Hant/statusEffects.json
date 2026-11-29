@@ -1,4 +1,5 @@
 {
+  "=== lvalonexrumia ===": "Mod",
   "seaccel": {
     "Name": "加速",
     "Description": "<OwnerName />的下回合開始時，獲得 <Level /> 層<h>閃避</h>。"
