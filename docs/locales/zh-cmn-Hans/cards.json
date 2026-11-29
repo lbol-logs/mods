@@ -3,7 +3,7 @@
     "It": "它",
     "-It_other": "它们"
   },
-
+  "=== AyaPlayerUnit ===": "Mod",
   "AyaAdventoftheDivineGrandson": {
     "Name": "神孙降临",
     "Description": "获得 <Mana />。<br />抽牌直到手牌满。<br /><PlayerName /> 免疫所有负面状态。<br />所有卡牌被使用两次。<br /><h>消耗品【<ToolPlayableTimes />】</h>",
@@ -1005,7 +1005,7 @@
     "UpgradedDescription": "于<PlayerName />回合结束时，对所有敌人施加 <Value1 /> 点<h>地狱火</h>。"
   },
   "FlandreWhitefire": {},
-
+  "=== lvalonexrumia ===": "Mod",
   "cardadrenaline": {
     "Name": "肾上腺素",
     "Description": "<h>当<PlayerName />的生命值少于</h> <he>50</he>% <h>时</h>：每当<PlayerName />的生命值降低时，获得 <Value1 /> 层<h>攻击提升</h>和 <Value2 /> 层<h>血块</h>。"
@@ -1333,7 +1333,7 @@
     "Description": "每当<PlayerName />对敌人施加<h>血迹</h>或<h>流血</h>，也施加 <Value1 /> 层另外那个状态。",
     "UpgradedDescription": "每当<PlayerName />对敌人施加<h>血迹</h>或<h>流血</h>，也施加 <Value1 /> 层另外那个状态。<br />对所有敌人施加 <Value1 /> 层<h>血迹</h>和<h>流血</h>。"
   },
-
+  "=== PatchouliMod ===": "Mod",
   "PatchouliAgniRadiance": {
     "Name": "火神的光辉",
     "Description": "<h>咏唱</h> <Value1 /> 个<h>火符</h>。<br /><h>每层充能</h>：额外<h>咏唱</h> <Value2 /> 个<h>火符</h>。"
@@ -1722,7 +1722,7 @@
     "Name": "水精灵",
     "Description": "造成 <Damage /> 点伤害。<br /><h>咏唱</h> <Value1 /> 个<h>水符</h>。<br /><h>咏唱</h> <Value1 /> 个<h>木符</h>。<br /><h>每层增幅</h>：<SelfName />的费用减少<Mana />。"
   },
-
+  "=== ReimuUnifierMod ===": "Mod",
   "ReimuUnifierAttackR": {
     "Name": "联合突击",
     "Description": "造成 <Damage /> 点伤害。"
@@ -2122,7 +2122,7 @@
     "ActiveDescription": "<hp>四重结界：</hp> 放逐一张手牌。获得相当于该牌费用 <he>6</he> 倍的<h>护盾</h>。",
     "UltimateDescription": "<hd>非常识之背面：</hd> 获得 <he>1</he> <h>天衣无缝</h>。<PlayerName />的下个回合开始时，所有敌人失去 <Value2 /> 点生命值。"
   },
-
+  "=== Sanae_Kochiya ===": "Mod",
   "SanaeAmuletDebuff": {
     "Name": "弘安东风谷",
     "Description": "<h>抉择</h>至少一项：<br />- 获得 <Value1 /> 点<h>火力</h>和 <Value1 /> 层<h>虚弱</h>。<br />- 获得 <Value1 /> 点<h>灵力</h>和 <Value1 /> 层<h>脆弱</h>。<br />- 获得 <Value1 /> 点最大生命，<Value1 /> 层<h>易伤</h>和<h>中毒</h>。"
@@ -2479,7 +2479,7 @@
     "Description": "将 1 张<h>小酌怡情</h>和<h>水花</h>加入手中。",
     "UpgradedDescription": "将 1 张<h>小酌怡情+</h>和<h>水花+</h>加入手中。"
   },
-
+  "=== YoumuMod ===": "Mod",
   "YoumuAgelessObsession": {
     "Name": "无量劫",
     "Description": "对所有敌人施加 <Value1 /> 层<h>锁定</h>。<br />敌人受到的<h>锁定</h>翻倍。"

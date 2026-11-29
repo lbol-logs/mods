@@ -11,7 +11,7 @@
     "turns": "ターン終了時まで",
     "turns_other": "次の<Duration />ターンの間"
   },
-
+  "=== AyaPlayerUnit ===": "Mod",
   "AyaAccelerationSe": {
     "Name": "加速",
     "Description": "<OwnerName />のターン終了時、<h>グレイズ</h>が<Count />まで補充される。<br /><OwnerName />が攻撃を<h>グレイズ</h>するたび、<h>加速</h>2を失う。"
@@ -504,7 +504,7 @@
     "Name": "見よ、燃える世界を",
     "Description": "<PlayerName />のターン終了時に敵全体に<h>業火</h>{Value}を与える。"
   },
-
+  "=== lvalonexrumia ===": "Mod",
   "seaccel": {
     "Name": "加速",
     "Description": "<OwnerName />の次のターン開始時、<h>グレイズ</h><Level />を得る。"
@@ -665,7 +665,7 @@
     "Name": "燃え上がる世界",
     "Description": "<PlayerName />が敵に<h>血の印</h>を与える度に、<h>出血</h><Level />を与える。<br /><PlayerName />が敵に<h>出血</h>を与える度に、<h>血の印</h><Level />を与える。"
   },
-
+  "=== Momiji ===": "Mod",
   "BlackWindSe": {
     "Name": "黒い風",
     "Description": "<h>エアカッター</h>は弱体1を付与する。"
@@ -778,7 +778,7 @@
     "Name": "森の守護者",
     "Description": "<OwnerName />のターン終了時、手札1枚につき<Level /><h>ブロック</h>を得る。"
   },
-
+  "=== PatchouliMod ===": "Mod",
   "PatchouliAstronomyStudySe": {
     "Name": "天文学研究",
     "Description": "<PlayerName />のターン開始時、手札に<h>天文学</h>が無い場合、<h>天文学</h>を<Level />枚手札に加える。"
@@ -898,7 +898,7 @@
     "Name": "木の印",
     "Description": "<h>パッシブ</h>:<h>木の印</h>の<h>アクティブ</h>ダメージを<PassiveAmount />増やす。<br /><h>アクティブ</h>:ライフが最も多い敵に<ActiveAmount />ダメージを与える。<ManaG />を得る。<br />現在のレベル<Level />"
   },
-
+  "=== Sanae_Kochiya ===": "Mod",
   "AmuletForEnemy": {
     "Name": "防波堤",
     "Description": "次にデッキに加えられる<Level />枚の状態異常でないカードは無効化される(<h>廃棄</h>される)。"
@@ -971,7 +971,7 @@
     "Name": "マナ保留",
     "Description": "次の$t(plurals.no, { 'count': {{Duration}} })ターン$t(plurals.until, { 'count': {{Duration}} })の間、<OwnerName />はターン終了時にマナを失わない。"
   },
-
+  "=== Utsuho ===": "Mod",
   "CautionStatus": {
     "Name": "CAUTION!",
     "Description": "<PlayerName />のターン開始時、<h>バースト</h>状態になり、<h>時間制限</h><Mana1 />。"
@@ -1040,6 +1040,7 @@
     "Name": "無駄省き",
     "Description": "カードを<h>廃棄</h>するたび、<h>熱</h><Level />を得る。"
   },
+  "=== YoumuMod ===": "Mod",
   "YoumuAgelessObsessionSe": {
     "Name": "一念無量劫",
     "Description": "対象にロックオン<h>ロックオン</h>が与えられた時, 追加でその<Level />倍の<h>ロックオン</h>を与える。"

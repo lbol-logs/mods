@@ -1,4 +1,5 @@
 {
+  "=== AyaPlayerUnit ===": "Mod",
   "AyaAdventoftheDivineGrandson": {
     "Name": "天孫降臨",
     "Description": "<Mana />を得る。<br />手札上限に達するまでカードを引く。<br /><PlayerName />は全てのデバフを受けない。<br /><h>パートナー</h>と<h>道具</h>以外の全てのカードが使用された時、それは2回使用される。この効果は重複しない。<br /><h>消耗品【<ToolPlayableTimes />】</h>",
@@ -1152,7 +1153,7 @@
     "Description": "{FlandreDamage}ダメージを{FlandreValue1}回与える。<br />戦闘終了まで、手札のカードをすべて{FlandreValue2}回<h>アップグレード</h>する。",
     "UpgradedDescription": "{FlandreDamage}ダメージを{FlandreValue1}回与える。<br />戦闘終了まで、手札のカードをすべて{FlandreValue2}回<h>アップグレード</h>する。"
   },
-
+  "=== lvalonexrumia ===": "Mod",
   "cardadrenaline": {
     "Name": "アドレナリン",
     "Description": "<h><PlayerName />ライフが</h>50<h>%未満の間</h>:<PlayerName />の体力が減少するたびに、<h>攻撃増大</h><Value1 />と<h>血盾</h><Value2 />を得る。"
@@ -1481,7 +1482,7 @@
     "Description": "<PlayerName />が敵に<h>血の印</h>又は<h>出血</h>を与える度に、そうでない方を<Value1 />あたえる。",
     "UpgradedDescription": "<PlayerName />が敵に<h>血の印</h>又は<h>出血</h>を与える度に、そうでない方を<Value1 />あたえる。<br />敵全体に<h>血の印</h><Value1 />と<h>出血</h><Value1 />を与える。"
   },
-
+  "=== Momiji ===": "Mod",
   "AdvantageousPosition": {
     "Name": "見下ろす優位",
     "Description": "<Block /><h>ブロック</h>を得る。<br /><h>臨時火力</h><Value1 />を得る。"
@@ -1814,7 +1815,7 @@
     "Name": "森の守護者",
     "Description": "ライフ<Value2 />を回復する。<br /><PlayerName />のターン終了時、手札1枚につき<Value1 /><h>ブロック</h>を得る。"
   },
-
+  "=== PatchouliMod ===": "Mod",
   "PatchouliAgniRadiance": {
     "Name": "アグニレイディアンス",
     "Description": "<h>火の印</h><Value1 />を得る。<br /><h>詠唱値</h>1につき<h>火の印</h><Value2 />を得る。<br /><h>詠唱</h>"
@@ -2204,7 +2205,7 @@
     "Name": "ウォーターエルフ",
     "Description": "<Damage />ダメージを与える。<br /><h>水の印</h><Value1 />を得る。<br /><h>木の印</h><Value1 />を得る。<br /><h>詠唱値</h>1につき、このカードのコストを<Mana />減らす。<br /><h>詠唱</h>"
   },
-
+  "=== Sanae_Kochiya ===": "Mod",
   "SanaeAmuletDebuff": {
     "Name": "弘安の東風谷",
     "Description": "一つ以上を<h>チョイス</h>：<br />- <h>火力</h><Value1 />と<h>脱力</h><Value1 />を得る。<br />- <h>霊力</h><Value1 />と<h>脆弱化</h><Value1 />を得る。<br />- 最大ライフを<Value1 />増加させて、<h>弱体</h><Value1 />と<h>毒</h><Value1 />を得る。"
@@ -2569,7 +2570,7 @@
     "Description": "<h>ちょい飲み</h>と<h>水沫</h>を1枚ずつ手札に加える。",
     "UpgradedDescription": "<h>ちょい飲み+</h>と<h>水沫+</h>を1枚ずつ手札に加える。"
   },
-
+  "=== Utsuho ===": "Mod",
   "AblativeArmor": {
     "Name": "高温蒸気アーマー",
     "Description": "<Block /><h>ブロック</h>を得る。<br />手札にある<h>質量体</h>を全て<h>廃棄</h>し、<h>廃棄</h>したカード1枚につき<Value1 /><h>バリア</h>を得る。"
@@ -2870,7 +2871,7 @@
     "Name": "零点フィールド",
     "Description": "<h>質量体</h><br /><h>牽引された時</h>：<Shield /><h>バリア</h>を得て、<h>虚無</h>を持つ<SelfName />のコピーを1枚手札に加える。"
   },
-
+  "=== YoumuMod ===": "Mod",
   "YoumuAgelessObsession": {
     "Name": "一念無量劫",
     "Description": "すべての敵に<h>ロックオン</h><Value1 />を与える。<br />対象が受けるロックオンが倍になる。"

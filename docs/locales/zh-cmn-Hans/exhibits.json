@@ -3,7 +3,7 @@
     "It": "它",
     "-It_other": "它们"
   },
-
+  "=== AyaPlayerUnit ===": "Mod",
   "Aya1up": {
     "Name": "1up",
     "Description": "下一次 <PlayerName /> 即将被击败时，恢复至最大生命值并移除所有减益。此效果仅生效一次。"
@@ -48,7 +48,7 @@
     "Name": "烧焦的相片",
     "Description": "提供基础法力<BaseMana />。<h>芙兰</h> 的专属卡牌将被添加到卡池中。<br />每当一个带有 <h>地狱火</h> 的敌人被击败时，将一半的 <h>地狱火</h> 施加给一个随机敌人。"
   },
-
+  "=== lvalonexrumia ===": "Mod",
   "exexa": {
     "Name": "唯暗独尊",
     "Description": "提供基础法力<BaseMana />，<h>EX露米娅</h>的专属卡牌会加入牌池。<br />在第一回合的开始时,对所有敌人施加 <Value1 /> 层<h>血迹</h>。<br /><PlayerName />的攻击伤害提升已损生命值的 <Value2 />% （向上取整）。"
@@ -69,7 +69,7 @@
     "Name": "真正的缎带",
     "Description": "提供基础法力<BaseMana />。<br />每场战斗的最开始时，所有敌人<h>减少</h> <Value2 />% 生命值 (最少 <Value2 /> 点生命值) <Value1 /> 次。<br />每场战斗的最开始时，对所有敌人施加 <Value1 /> 层<h>血迹</h>和<h>严重流血</h>。"
   },
-
+  "=== PatchouliMod ===": "Mod",
   "PatchouliExhibitB": {
     "Name": "元素印记",
     "Description": "提供基础法力<Mana />。<h>帕秋莉</h>的专属卡牌会加入牌池。<br /><PlayerName />的回合开始时，如果<PlayerName />没有<h>$t(PatchouliExhibitB.Sign, { 'context': {{Sign}} })符</h>，<h>咏唱</h> <Value1 /> 个<h>$t(PatchouliExhibitB.Sign, { 'context': {{Sign}} })符</h>。",
@@ -85,7 +85,7 @@
     "Name": "水之魔导书",
     "Description": "提供基础法力<Mana />。<h>帕秋莉</h>的专属卡牌会加入牌池。<br />每场战斗的第一回合开始时，将一张<h>天文学</h>加入手中。<br />当一张<h>增幅</h>层数不小于 <BoostThreshold1 /> 的牌被打出时， 获得 <Value2 /> 点格挡。"
   },
-
+  "=== ReimuUnifierMod ===": "Mod",
   "ReimuUnifierExhibitA": {
     "Name": "战术效率手册",
     "Description": "提供基础法力<Mana />。<h>博丽灵梦</h>的专属卡牌会加入牌池。<br />每场战斗中，首次通过打出召唤一个<h>同伴</h>时，获得<Mana2 />。"
@@ -94,7 +94,7 @@
     "Name": "八云紫的通信宝珠",
     "Description": "提供基础法力<Mana />。<h>博丽灵梦</h>的专属卡牌会加入牌池。<br />每当通过打出召唤一个<h>同伴</h>时，获得<he>3</he> <h>护盾</h>。"
   },
-
+  "=== Sanae_Kochiya ===": "Mod",
   "SanaeClayVolcano": {
     "Name": "黏土火山",
     "Description": "抽牌堆洗牌时，获得 <Value1 /> 点<h>暂得灵力</h>。"
@@ -115,7 +115,7 @@
     "Name": "借书卡",
     "Description": "<PlayerName />的回合开始时，如果上回合没有打出过攻击牌，获得 <Value1 /> 层<h>庇护</h>。"
   },
-
+  "=== YoumuMod ===": "Mod",
   "YoumuExhibitG": {
     "Name": "研磨过的楼观剑",
     "Description": "提供基础法力<Mana />，<h>妖梦</h>的专属卡牌会加入牌池。<br />战斗开始时，对所有敌人施加 <Value1 /> 层<h>锁定</h>。<br />敌人的回合开始时，不会减少<h>锁定</h>的层数"

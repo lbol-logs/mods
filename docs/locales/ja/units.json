@@ -1,4 +1,5 @@
 {
+  "=== AyaPlayerUnit ===": "Mod",
   "AyaBossFlandre": "フランドール・スカーレット",
   "AyaBossKoishi": "古明地こいし",
   "AyaBossOkina": "摩多羅隠岐奈",
@@ -25,16 +26,21 @@
   "AyaTargetDummy": "Target Dummy",
   "FlandrePlayerUnit": "フランドール",
   "FlandrePlayerUnit_short": "フランドール",
-
+  "=== lvalonexrumia ===": "Mod",
   "lvalonexrumia": "EXルーミア",
+  "=== Momiji ===": "Mod",
   "Momiji": "犬走椛",
   "Momiji_short": "椛",
+  "=== PatchouliMod ===": "Mod",
   "PatchouliMod": "パチュリー・ノーレッジ",
   "PatchouliMod_short": "パチュリー",
+  "=== Sanae_Kochiya ===": "Mod",
   "Sanae_Kochiya": "東風谷早苗",
   "Sanae_Kochiya_short": "早苗",
+  "=== Utsuho ===": "Mod",
   "Utsuho": "霊烏路空",
   "Utsuho_short": "空",
+  "=== YoumuMod ===": "Mod",
   "YoumuMod": "魂魄妖夢",
   "YoumuMod_short": "妖夢"
 }
