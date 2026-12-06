@@ -1,4 +1,5 @@
 {
+  "=== lvalonexrumia ===": "Mod",
   "exexa": {
     "Name": "唯暗獨尊",
     "Description": "提供基礎法力<BaseMana />，<h>EX露米婭</h>的專屬卡牌會加入牌池。<br />在第一回合的開始時,對所有敵人施加 <Value1 /> 層<h>血跡</h>。<br /><PlayerName />的攻擊傷害提升已損生命值的 <Value2 />% （向上取整）。"

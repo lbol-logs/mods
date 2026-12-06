@@ -17,11 +17,11 @@
     "it": "it",
     "it_other": "them"
   },
-  "ordinal_1": "<Value2 />st",
-  "ordinal_2": "<Value2 />nd",
-  "ordinal_3": "<Value2 />rd",
-  "ordinal": "<Value2 />th",
-
+  "ordinal_1": "1st",
+  "ordinal_2": "2nd",
+  "ordinal_3": "3rd",
+  "ordinal": "{{context}}th",
+  "=== AyaPlayerUnit ===": "Mod",
   "AyaAdventoftheDivineGrandson": {
     "Name": "Advent of the Divine Grandson",
     "Description": "Gain <Mana />.<br />Draw cards until the hand is full.<br /><PlayerName /> is immune to all debuffs.<br />All cards are played twice.<br /><h>Limited【<ToolPlayableTimes />】</h>",
@@ -1175,7 +1175,7 @@
     "Description": "Deal {FlandreDamage} damage {FlandreValue1} time$t(plurals.-s, { 'count': {{FlandreValue1}} }).<br /><h>Upgrade</h> all cards in the hand {FlandreValue2} time$t(plurals.-s, { 'count': {{FlandreValue2}} }) until the end of combat.",
     "UpgradedDescription": "Deal {FlandreDamage} damage {FlandreValue1} time$t(plurals.-s, { 'count': {{FlandreValue1}} }).<br /><h>Upgrade</h> all cards in the hand {FlandreValue2} time$t(plurals.-s, { 'count': {{FlandreValue2}} }) until the end of combat."
   },
-
+  "=== lvalonexrumia ===": "Mod",
   "cardadrenaline": {
     "Name": "Adrenaline",
     "Description": "<h>While <PlayerName /> has less than</h> <he>50</he>% <h>life</h>: Whenever <PlayerName />'s life decreases, gain <Value1 /> <h>Attack Increase</h> and <Value2 /> <h>Blood Clot</h>."
@@ -1504,7 +1504,7 @@
     "Description": "Whevener <PlayerName /> applies <h>Blood Mark</h> or <h>Bleed</h> to an enemy, also apply <Value1 /> of the other.",
     "UpgradedDescription": "Whevener <PlayerName /> applies <h>Blood Mark</h> or <h>Bleed</h> to an enemy, also apply <Value1 /> of the other.<br />Apply <Value1 /> <h>Blood Mark</h> and <h>Bleed</h> to each enemy."
   },
-
+  "=== Momiji ===": "Mod",
   "AdvantageousPosition": {
     "Name": "Advantageous Position",
     "Description": "Gain <Block /> <h>Block</h>.<br />Gain <Value1 /> <h>Temporary Firepower</h>."
@@ -1838,7 +1838,7 @@
     "Name": "Woodland Sentry",
     "Description": "Gain <Value2 /> life.<br />At the end of <PlayerName />'s turn, gain <Value1 /> block for each card in hand."
   },
-
+  "=== PatchouliMod ===": "Mod",
   "PatchouliAgniRadiance": {
     "Name": "Agni Radiance",
     "Description": "<h>Spellcast</h> <Value1 /> <h>Fire Sign</h>.<br /><h>For each Boost</h>: <h>Spellcast</h> <Value2 /> additional <h>Fire Sign</h>."
@@ -2228,7 +2228,7 @@
     "Name": "Water Elf",
     "Description": "Deal <Damage /> damage.<br /><h>Spellcast</h> <Value1 /> <h>Water Sign</h>.<br /><h>Spellcast</h> <Value1 /> <h>Wood Sign</h>.<br /><h>For each Boost</h>: <SelfName /> costs <Mana /> less to play."
   },
-
+  "=== ReimuUnifierMod ===": "Mod",
   "ReimuUnifierAttackR": {
     "Name": "Combined Assault",
     "Description": "Deal <Damage /> damage."
@@ -2628,7 +2628,7 @@
     "ActiveDescription": "<hp>Quadruple Barrier:</hp> <h>Exile</h> a card from the hand. Gain <h>Barrier</h> equal to <he>6</he> times that card's cost.",
     "UltimateDescription": "<hd>Underside of Uncommon Sense:</hd> Gain <he>1</he> <h>Flawless</h>. At the start of <PlayerName />'s next turn, each enemy loses <Value2 /> life."
   },
-
+  "=== Sanae_Kochiya ===": "Mod",
   "SanaeAmuletDebuff": {
     "Name": "Kouan Era Kochiya",
     "Description": "<h>Choose</h> one or more:<br />- Gain <Value1 /> <h>Firepower</h> and <h>Weak</h>.<br />- Gain <Value1 /> <h>Spirit</h> and <h>Frail</h>.<br />- Gain <Value1 /> maximum life, <h>Vulnerable</h> and <h>Poison</h>."
@@ -2993,7 +2993,7 @@
     "Description": "Add a <h>Tipsy</h> and a <h>Splash</h> to the hand.",
     "UpgradedDescription": "Add a <h>Tipsy+</h> and a <h>Splash+</h> to the hand."
   },
-
+  "=== Utsuho ===": "Mod",
   "AblativeArmor": {
     "Name": "Ablative Armor",
     "Description": "Gain <Block /> <h>Block</h>.<br /><h>Exile</h> all cards with <h>Mass</h> in the Hand, and gain <Value1 /> <h>Barrier</h> for each card <h>Exiled</h>."
@@ -3294,7 +3294,7 @@
     "Name": "Zero-Point Field",
     "Description": "Has <h>Mass</h>.<br /><h>When Pulled</h>: Gain <Shield /> <h>Barrier</h> and add a copy of <SelfName /> to the hand with <h>Ethereal</h>."
   },
-
+  "=== YoumuMod ===": "Mod",
   "YoumuAgelessObsession": {
     "Name": "Ageless Obsession",
     "Description": "Apply <Value1 /> <h>Lock On</h> to each enemy.<br />Whenever an enemy gains <h>Lock On</h>, double the amount gained."

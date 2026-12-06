@@ -1,4 +1,5 @@
 {
+  "=== AyaPlayerUnit ===": "Mod",
   "Aya1up": {
     "Name": "１アップ",
     "Description": "次に<PlayerName />が敗北するとき、代わりに体力を完全回復しデバフをすべて取り除く。一度だけ効果がある。"
@@ -75,7 +76,7 @@
     "Name": "破れたテディベア",
     "Description": "戦闘開始時、<h>火力</h>を<Value1 />得る。<br /><h>狂血</h>の効果が、<PlayerName />の失ったライフ1%につきさらに<he>{Value4}</he>%増加する。"
   },
-
+  "=== lvalonexrumia ===": "Mod",
   "exexa": {
     "Name": "崇められし闇",
     "Description": "マナ基盤に<Mana />を加える。<h>EXルーミア</h>固有のカードが出現するようになる。<br />各戦闘の最初のターン開始時、敵全体に<h>血の印</h><Value1 />を与える。<br /><PlayerName />の攻撃ダメージが、失ったライフの<Value2 />%分だけ増加する。（端数切り上げ）"
@@ -96,7 +97,7 @@
     "Name": "真のリボン",
     "Description": "マナ基盤に<Mana />を加える。<br />戦闘開始時、敵全体のライフを<Value2 />%最低(<Value2 />ライフ)だけ<Value1 />回<h>減少</h>させる。<br />戦闘開始時、敵全体に<h>血の印</h><Value1 />と<h>大量出血</h><Value1 />を与える。"
   },
-
+  "=== Momiji ===": "Mod",
   "BatteredShield": {
     "Name": "使い古された盾",
     "Description": "マナ基盤に<Mana />を加える。<h>椛</h>固有のカードが出現するようになる。<br />各ターン<h>ブロック</h>か<h>バリア</h>を得た時、一度だけ<h>反射</h>を得る。"
@@ -105,7 +106,7 @@
     "Name": "ヘビーブレード",
     "Description": "マナ基盤に<Mana />を加える。<h>椛</h>固有のカードが出現するようになる。<br />各ターン最初に攻撃した敵に対し、<h>臨時火力ダウン</h><Value1 />を与える。<br />(それぞれの敵につき各戦闘中1回まで)"
   },
-
+  "=== PatchouliMod ===": "Mod",
   "PatchouliExhibitB": {
     "Name": "精霊の印章",
     "Description": "マナ基盤に<Mana />を加え、<h>パチュリー</h>専用のカードが出現するようになる。<br /><PlayerName />のターン開始時に<PlayerName />が<h>$t(PatchouliExhibitB.Sign, { 'context': {{Sign}} })印</h>を得ていない場合、<h>$t(PatchouliExhibitB.Sign, { 'context': {{Sign}} })印</h><Value1 />を得る。",
@@ -121,7 +122,7 @@
     "Name": "水のグリモワール",
     "Description": "マナ基盤に<Mana />を加え、<h>パチュリー</h>専用のカードが出現するようになる。<br />戦闘開始時、<h>天文学</h>を手札に加える。<br /><h>詠唱値</h><BoostThreshold1 />以上の<h>詠唱</h>カードを使用した場合、<Value2 /><h>ブロック</h>を得る。"
   },
-
+  "=== Sanae_Kochiya ===": "Mod",
   "SanaeClayVolcano": {
     "Name": "粘土製の火山",
     "Description": "山札をシャッフルするたび、<h>臨時霊力</h><Value1 />を得る。"
@@ -142,7 +143,7 @@
     "Name": "図書カード",
     "Description": "<PlayerName />のターン開始時、前のターンに攻撃カードを使用してなかった場合、<h>庇護</h><Value1 />を得る。"
   },
-
+  "=== Utsuho ===": "Mod",
   "BlackSun": {
     "Name": "黒の太陽",
     "Description": "マナ基盤に<Mana />を加え、<h>空</h>専用のカードが出現するようになる。山札をシャッフルするたび、捨て札にあるカードの枚数だけ<Value1 />ダメージを敵全体に与える。"
@@ -151,7 +152,7 @@
     "Name": "制御棒",
     "Description": "マナ基盤に<Mana />を加え、<h>空</h>専用のカードが出現するようになる。カードをプレイするたびに、<h>熱</h>1を得る。"
   },
-
+  "=== YoumuMod ===": "Mod",
   "YoumuExhibitG": {
     "Name": "研ぎ澄まされた楼観剣",
     "Description": "マナ基盤に <Mana /> を加える。<h>妖夢</h> 固有のカードが出現するようになる.<br />戦闘開始時, 敵全体に<h>ロックオン</h><Value1 /> を与える。敵はターン開始時 <h>ロックオン</h> を失わない。"

@@ -1,16 +1,22 @@
 {
+  "=== AyaPlayerUnit ===": "Mod",
   "AyaPlayerUnitA": "旋符「红叶扇风」",
   "AyaPlayerUnitB": "突符「天狗巨暴流」",
   "FlandrePlayerUnitA": "禁忌「恨之迷宫」",
   "FlandrePlayerUnitB": "禁忌「莱瓦汀」",
+  "=== lvalonexrumia ===": "Mod",
   "lvalonexrumiaA": "终符「灭绝」",
   "lvalonexrumiaB": "血符「腥红的月光奏鸣曲」",
+  "=== PatchouliMod ===": "Mod",
   "PatchouliModA": "符之二「大洪水四十日」",
   "PatchouliModB": "符之一「圣爱尔摩爆炸」",
+  "=== ReimuUnifierMod ===": "Mod",
   "ReimuUnifierModA": "友谊的象征？「魔理沙来救场！」",
   "ReimuUnifierModB": "组合「加强型双重结界」",
+  "=== Sanae_Kochiya ===": "Mod",
   "Sanae_KochiyaA": "祈愿「拒绝堆积」",
   "Sanae_KochiyaB": "御签「暴乱神签连掷」",
+  "=== YoumuMod ===": "Mod",
   "YoumuModA": "人界剑「天女返」",
   "YoumuModB": "魂魄「幽明求闻持聪明之法」"
 }

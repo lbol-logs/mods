@@ -1,4 +1,5 @@
 {
+  "=== AyaPlayerUnit ===": "Mod",
   "AyaBossFlandre": "芙兰朵露",
   "AyaBossKoishi": "古明地恋",
   "AyaBossOkina": "摩多罗隐岐奈",
@@ -21,14 +22,18 @@
   "AyaTanuki": "小狸猫",
   "FlandrePlayerUnit": "芙兰朵露",
   "FlandrePlayerUnit_short": "芙兰",
-
+  "=== lvalonexrumia ===": "Mod",
   "lvalonexrumia": "EX露米娅",
+  "=== PatchouliMod ===": "Mod",
   "PatchouliMod": "帕秋莉·诺蕾姬",
   "PatchouliMod_short": "帕秋莉",
+  "=== ReimuUnifierMod ===": "Mod",
   "ReimuUnifierMod": "博丽灵梦",
   "ReimuUnifierMod_short": "灵梦",
+  "=== Sanae_Kochiya ===": "Mod",
   "Sanae_Kochiya": "东风谷早苗",
   "Sanae_Kochiya_short": "早苗",
+  "=== YoumuMod ===": "Mod",
   "YoumuMod": "魂魄妖梦",
   "YoumuMod_short": "妖梦"
 }

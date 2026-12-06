@@ -1,4 +1,5 @@
 {
+  "=== AyaPlayerUnit ===": "Mod",
   "Aya1up": {
     "Name": "1up",
     "Description": "The next time <PlayerName /> would be defeated, heal to maximum life and remove all debuffs instead. This effect only works once."
@@ -75,7 +76,7 @@
     "Name": "Torn Teddy Bear",
     "Description": "At the start of combat, Gain <Value1 /> <h>Firepower</h>.<br />The effect of <h>Bloodlust</h> is further increased by <he>{Value4}</he>% for every 1% of <PlayerName />'s life lost."
   },
-
+  "=== lvalonexrumia ===": "Mod",
   "exexa": {
     "Name": "Honored Darkness",
     "Description": "Adds <Mana /> to the mana base. Cards unique to <h>EX Rumia</h> are added to the card pool.<br />At the start of the first turn each combat, apply <Value1 /> <h>Blood Mark</h> to each enemy.<br /><PlayerName />'s attack damage is increased by <Value2 />% of life lost (rounded up)."
@@ -96,7 +97,7 @@
     "Name": "True Ribbon",
     "Description": "Adds <Mana /> to the mana base.<br />At the very start of each combat, <h>decrease</h> life of each enemy by <Value2 />% (minimum <Value2 /> life) <Value1 /> times.<br />At the very start of each combat, apply <Value1 /> <h>Blood Mark</h> and <h>Severe Bleed</h> to each enemy."
   },
-
+  "=== Momiji ===": "Mod",
   "BatteredShield": {
     "Name": "Battered Shield",
     "Description": "Adds <Mana /> to the mana base. Cards unique to <h>Momiji Inubashiri</h> are added to the card pool.<br />The first time Block or Barrier is gained each turn, gain <Value1 /> <h>Reflection</h>."
@@ -105,7 +106,7 @@
     "Name": "Heavy Blade",
     "Description": "Adds <Mana /> to the mana base. Cards unique to <h>Momiji Inubashiri</h> are added to the card pool.<br />The first time <PlayerName /> deals attack damage to an enemy each combat, apply <Value1 /> <h>Temporary Firepower Down</h> to that enemy."
   },
-
+  "=== PatchouliMod ===": "Mod",
   "PatchouliExhibitB": {
     "Name": "Elemental Sigil",
     "Description": "Adds <Mana /> to the mana base. Cards unique to <h>Patchouli</h> are added to the card pool.<br />At the start of the Player's turn, if the Player doesn't have any <h>$t(PatchouliExhibitB.Sign, { 'context': {{Sign}} }) Sign</h>, <h>Spellcast</h> <Value1 /> <h>$t(PatchouliExhibitB.Sign, { 'context': {{Sign}} }) Sign</h>.",
@@ -121,7 +122,7 @@
     "Name": "Water Grimoire",
     "Description": "Adds <Mana /> to the mana base. Cards unique to <h>Patchouli</h> are added to the card pool.<br />At the start of the first turn each combat, add an <h>Astronomy</h> to the hand.<br />Whenever a card that has been <h>Boosted</h> <BoostThreshold1 /> or more times is played, gain <Value2 /> Block."
   },
-
+  "=== ReimuUnifierMod ===": "Mod",
   "ReimuUnifierExhibitA": {
     "Name": "Tactical Efficiency Manual",
     "Description": "Adds <Mana /> to the mana base. Cards unique to <h>ReimuUnifier</h> are added to the card pool.<br />The first time a <h>Teammate</h> is summoned by playing it each combat, gain <Mana2 />."
@@ -130,7 +131,7 @@
     "Name": "Yukari's Communication Orb",
     "Description": "Adds <Mana /> to the mana base. Cards unique to <h>ReimuUnifier</h> are added to the card pool.<br />Whenever a <h>Teammate</h> is summoned by being played, gain <he>3</he> <h>Barrier</h>."
   },
-
+  "=== Sanae_Kochiya ===": "Mod",
   "SanaeClayVolcano": {
     "Name": "Clay Volcano",
     "Description": "Whenever the draw pile is shuffled, gain <Value1 /> <h>Temporary Spirit</h>."
@@ -151,7 +152,7 @@
     "Name": "Library Card",
     "Description": "At the start of <PlayerName />'s turn, if no attack cards were played last turn, gain <Value1 /> <h>Ward</h>."
   },
-
+  "=== Utsuho ===": "Mod",
   "BlackSun": {
     "Name": "Black Sun",
     "Description": "Adds <Mana /> to the mana base. Cards unique to <h>Utsuho</h> are added to the card pool. When the Draw pile is shuffled, deal <Value1 /> damage to each enemy for each card in the Discard pile."
@@ -160,7 +161,7 @@
     "Name": "Control Rod",
     "Description": "Adds <Mana /> to the mana base. Cards unique to <h>Utsuho</h> are added to the card pool. Whenever a card is played, gain 1 <h>Heat</h>."
   },
-
+  "=== YoumuMod ===": "Mod",
   "YoumuExhibitG": {
     "Name": "Honed Roukanken",
     "Description": "Adds <Mana /> to the mana base. Cards unique to <h>Youmu</h> are added to the card pool.<br />At the start of combat, apply <Value1 /> <h>Lock On</h> to each enemy.<br />Enemies do not lose <h>Lock on</h> at the start of each turn."
